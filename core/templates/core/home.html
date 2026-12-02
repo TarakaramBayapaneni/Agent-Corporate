@@ -1,0 +1,83 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{ company_name }} | AI Workforce</title>
+
+    <link rel="stylesheet"
+          href="{% static 'core/css/style.css' %}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            ◈ Agent<span>Corporate</span>
+        </div>
+
+        <div class="nav-label">
+            AI WORKFORCE PLATFORM
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+
+            <p class="eyebrow">THE FUTURE OF WORK</p>
+
+            <h1>
+                Build Your Own<br>
+                <span>AI Company.</span>
+            </h1>
+
+            <p class="description">
+                Create intelligent employees, manage
+                projects and orchestrate an entire
+                digital workforce.
+            </p>
+
+            <a href="#features" class="primary-btn">
+                Explore AgentCorporate ↓
+            </a>
+
+        </section>
+
+        <section class="features" id="features">
+
+            <article class="feature-card">
+                <div class="feature-icon">◎</div>
+                <h2>AI Employees</h2>
+                <p>Build your intelligent workforce.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">▤</div>
+                <h2>Agile Projects</h2>
+                <p>Plan, execute and track work.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">◇</div>
+                <h2>Collaboration</h2>
+                <p>Connect your autonomous agents.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 {{ company_name }}
+        | Development v{{ version }}
+    </footer>
+
+</body>
+</html>
